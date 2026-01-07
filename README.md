@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Shazam API QA Automation - Serenity BDD Framework
 
 **Framework Prueba Tecnica QA automation Rappipay**.
@@ -44,3 +45,6 @@ Surefire me permite paralelizacion y generar Reportes JSON
 git clone https://github.com/davidmelo04-ctrl/shazam-api-serenity-automation-
 cd shazam-api-serenity-automation-
 ./mvnw.cmd clean verify serenity:aggregate
+=======
+# shazam-api-serenity-automation-
+>>>>>>> a29fb57e06daf6a4882e669082fddfcb3f92bda3
